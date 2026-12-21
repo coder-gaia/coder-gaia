@@ -39,6 +39,9 @@ More projects at [alexandregaia.me](https://alexandregaia.me).
 
 ## Open source contributions
 
+- **[Recharts](https://github.com/recharts/recharts)** · [PR #8672](https://github.com/recharts/recharts/pull/8672) (Open)<br>
+  Proposed `neckWidth` and `neckHeight` props to keep the last stage of a funnel chart readable when values drop sharply. Added 12 regression tests covering reversed funnels, zero values, and resizing without remounting.
+
 - **[date-fns](https://github.com/date-fns/date-fns)** · [PR #4638](https://github.com/date-fns/date-fns/pull/4638) (Open)<br>
   Proposed a fix for a bug in `intervalToDuration` that could produce negative hours when an interval ended just short of a full month. Added regression tests for intervals ending on September 30 and February 29.
 
